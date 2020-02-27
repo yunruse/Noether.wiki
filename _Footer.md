@@ -1,2 +1,1 @@
----
-**[Noether Wiki](/)**
+**[Noether Wiki](/yunruse/noether/wiki)**
