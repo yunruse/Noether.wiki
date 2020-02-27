@@ -1,1 +1,1 @@
-**[Noether Wiki](/yunruse/noether/wiki)**
+⚠ Noether is currently in alpha. Please do report an issue, no matter how small, if documentation (or behaviour!) is incomplete, incomprehensible, or incorrect.
